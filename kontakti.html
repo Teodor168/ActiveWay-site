@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакти - ActiveWay</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+<header>
+    <img src="images/logo.svg" alt="Лого">
+    <span>Active<b>Way</b></span>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="index.html">Начало</a></li>
+        <li><a href="asfalt.html">Асфалт</a></li>
+        <li><a href="pateki.html">Пътеки</a></li>
+        <li><a href="razmeri.html">Размери</a></li>
+        <li><a href="koshnica.html">Кошница</a></li>
+        <li><a href="kontakti.html" class="active">Контакти</a></li>
+    </ul>
+</nav>
+
+<div class="main">
+    <h1>Контакти</h1>
+    <p class="intro">Имате въпрос за модел, номер или поръчка? Пишете ни или ни се обадете.</p>
+
+    <div class="columns">
+        <div class="col">
+            <h2>Магазин ActiveWay</h2>
+            <p>Адрес: гр. Пловдив, ул. &bdquo;Спортна&ldquo; 5<br>
+            Телефон: 0888 123 456<br>
+            Имейл: info@activeway.bg</p>
+
+            <h3>Работно време</h3>
+            <ul class="square">
+                <li>Понеделник - петък: 9:00 - 19:00</li>
+                <li>Събота: 10:00 - 16:00</li>
+                <li>Неделя: почивен ден</li>
+            </ul>
+
+            <hr>
+
+            <h3>Полезни връзки</h3>
+            <ul>
+                <li><a href="https://worldathletics.org/" class="ext" target="_blank">World Athletics</a></li>
+                <li><a href="https://www.who.int/health-topics/physical-activity" class="ext" target="_blank">СЗО за физическата активност</a></li>
+            </ul>
+        </div>
+
+        <div class="col">
+            <h2>Изпратете запитване</h2>
+            <form action="kontakti.html">
+                <label for="name">Име</label>
+                <input type="text" id="name" required>
+                <label for="email">Имейл</label>
+                <input type="email" id="email" required>
+                <label for="topic">Тема</label>
+                <select id="topic">
+                    <option>Номер</option>
+                    <option>Наличност</option>
+                    <option>Поръчка</option>
+                    <option>Друго</option>
+                </select>
+                <label for="msg">Съобщение</label>
+                <textarea id="msg" rows="5" required></textarea>
+                <button type="submit" class="btn">Изпрати</button>
+            </form>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2026 ActiveWay - обувки за бягане по асфалт и пътеки</p>
+    <a href="#top" class="to-top">Към началото на страницата</a>
+</footer>
+
+</body>
+</html>

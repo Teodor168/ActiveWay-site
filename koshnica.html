@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кошница - ActiveWay</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+<header>
+    <img src="images/logo.svg" alt="Лого">
+    <span>Active<b>Way</b></span>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="index.html">Начало</a></li>
+        <li><a href="asfalt.html">Асфалт</a></li>
+        <li><a href="pateki.html">Пътеки</a></li>
+        <li><a href="razmeri.html">Размери</a></li>
+        <li><a href="koshnica.html" class="active">Кошница</a></li>
+        <li><a href="kontakti.html">Контакти</a></li>
+    </ul>
+</nav>
+
+<div class="main">
+    <h1>Кошница</h1>
+    <p class="intro">Проверете избраните обувки, попълнете данните си и натиснете &bdquo;Поръчай&ldquo;.</p>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Снимка</th>
+                <th>Модел</th>
+                <th>Номер</th>
+                <th>Единична цена</th>
+                <th>Количество</th>
+                <th>Стойност</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td><img src="images/volt-daily.jpg" alt="Volt Daily"></td><td>Volt Daily</td><td>42</td><td>89,90 &euro;</td><td>1</td><td>89,90 &euro;</td></tr>
+            <tr><td><img src="images/fjord-shield.jpg" alt="Fjord Shield"></td><td>Fjord Shield</td><td>43</td><td>139,90 &euro;</td><td>1</td><td>139,90 &euro;</td></tr>
+            <tr><td><img src="images/sky-marathon.jpg" alt="Sky Marathon"></td><td>Sky Marathon</td><td>41</td><td>129,90 &euro;</td><td>2</td><td>259,80 &euro;</td></tr>
+            <tr class="total"><td colspan="5">Обща стойност</td><td>489,60 &euro;</td></tr>
+        </tbody>
+    </table>
+
+    <hr class="line">
+
+    <h2>Данни за доставка</h2>
+    <form action="koshnica.html#done">
+        <label for="name">Име и фамилия</label>
+        <input type="text" id="name" required>
+        <label for="phone">Телефон</label>
+        <input type="tel" id="phone" required>
+        <label for="address">Адрес за доставка</label>
+        <input type="text" id="address" required>
+        <label>Плащане</label>
+        <label><input type="radio" name="pay" checked> Наложен платеж</label>
+        <label><input type="radio" name="pay"> С карта при доставка</label>
+        <button type="submit" class="btn">Поръчай</button>
+    </form>
+    <p id="done" class="notice">Благодарим ви! Поръчката е приета. Това е демонстрация, затова не се изпраща истинска поръчка.</p>
+</div>
+
+<footer>
+    <p>&copy; 2026 ActiveWay - обувки за бягане по асфалт и пътеки</p>
+    <a href="#top" class="to-top">Към началото на страницата</a>
+</footer>
+
+</body>
+</html>
